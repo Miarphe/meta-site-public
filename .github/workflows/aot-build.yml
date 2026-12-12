@@ -32,7 +32,7 @@ defaults:
   run:
     shell: bash
 env:
-  AOT_CLOUD_VERSION: "24"
+  AOT_CLOUD_VERSION: "25"
   GH_TOKEN: ${{ github.token }}
   REL: ${{ inputs.release_id }}
   PUB_TAG: ${{ inputs.pub_tag }}
