@@ -3,7 +3,7 @@ import os
 import re
 import sys
 
-PASS = "211"
+PASS = "212"
 AGP = "8.13.0"
 KOTLIN = "2.0.21"
 COMPOSE_BOM = "2024.11.00"
@@ -155,6 +155,7 @@ android {
 kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+        freeCompilerArgs.add("-Xskip-metadata-version-check")
     }
 }
 
